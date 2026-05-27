@@ -1,17 +1,42 @@
-**__pycache__**
-**build**
-**egg-info**
-**dist**
-data/
+# python
+__pycache__/
 *.pyc
+
+# build
+build/
+dist/
+*.egg-info/
+
+# virtual env
 venv/
-*.idea/
+.env/
+
+# IDE
+.idea/
+.vscode/
+
+# compiled
 *.so
-*.yaml
-*.sh
+
+# dataset
+data/
+
+# model checkpoints
 *.pth
+
+# generated infos
 *.pkl
-*.zip
+
+# point cloud dataset
 *.bin
-output
-version.py
+
+# training outputs
+output/
+
+# archives
+*.zip
+
+# temp
+*.log
+
+*.run
